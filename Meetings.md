@@ -1,6 +1,6 @@
 ## Week 1
-Date | Length
---- | ---
-2021 01 21 | 1h 20m
+Date | Start | Length
+--- | --- | ---
+Jan 21 2021 | 11:15am CST | 1h 15m
 
-[stuff discussed here]
+All group members were in attendance.
