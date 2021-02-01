@@ -1,6 +1,36 @@
-## Week 1
+# Week 1
 Date | Start | Length
 --- | --- | ---
-Jan 21 2021 | 11:15am CST | 1h 15m
+Jan 21 2021 | 10:00am CST | 1h 15m
 
-All group members were in attendance.
+All group members were in attendance.  
+
+Things that were discussed:
+* Introducing each other
+* Brainstormed potential project ideas
+* Discussed potential tech stacks
+* Picked project idea (GamersNet)
+
+# Week 2
+Date | Start | Length
+--- | --- | ---
+Jan 26 2021 | 10:00am CST | 1h 30m
+
+All group members were in attendance.  
+
+Things that were discussed:
+* Tech stack was chosen: MERN
+* Created list of potential features and user stories
+
+# Week 3
+Date | Start | Length
+--- | --- | ---
+Feb 1 2021 | 10:00am CST | 1h 30m
+
+All group members were in attendance.  
+
+Things that were discussed:
+* Settled on four features for the project
+* Finished creating user stories for those features
+* Created dev tasks for users stories
+* Started to create issues on GitHub
