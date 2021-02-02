@@ -34,3 +34,13 @@ Things that were discussed:
 * Finished creating user stories for those features
 * Created dev tasks for users stories
 * Started to create issues on GitHub
+
+# Week 3
+Date | Start | Length
+--- | --- | ---
+Feb 2 2021 | 10:23am CST | ...
+
+All group members were in attendance.  
+
+Things that were discussed:
+* ...
