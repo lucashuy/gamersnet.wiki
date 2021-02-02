@@ -22,7 +22,6 @@ Things that were discussed:
 * Tech stack was chosen: MERN
 * Created list of potential features and user stories
 
-# Week 3
 Date | Start | Length
 --- | --- | ---
 Feb 1 2021 | 10:00am CST | 1h 30m
