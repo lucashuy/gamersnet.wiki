@@ -2,4 +2,4 @@
 * [Meeting Times](https://github.com/itslupus/gamersnet/wiki/Meetings)
 * [Architecture](https://github.com/itslupus/gamersnet/wiki/Architecture)
 * [Tools & Tech]()
-* [Commit Guidelines]()
+* [Commit Guidelines](https://github.com/itslupus/gamersnet/blob/master/CONTRIBUTING.md)
