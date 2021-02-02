@@ -22,6 +22,7 @@ Things that were discussed:
 * Tech stack was chosen: MERN
 * Created list of potential features and user stories
 
+# Week 3
 Date | Start | Length
 --- | --- | ---
 Feb 1 2021 | 10:00am CST | 1h 30m
@@ -34,7 +35,6 @@ Things that were discussed:
 * Created dev tasks for users stories
 * Started to create issues on GitHub
 
-# Week 3
 Date | Start | Length
 --- | --- | ---
 Feb 2 2021 | 10:23am CST | ...
