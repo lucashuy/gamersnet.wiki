@@ -1,1 +1,1 @@
-![System Design Architecture](https://github.com/itslupus/gamersnet/blob/master/Architecture/Architecture.png?raw=true)
+![System Design Architecture](https://github.com/itslupus/gamersnet/blob/master/Architecture/Architecture.png)
