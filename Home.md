@@ -1,6 +1,6 @@
-## Dis our project
+# GamersNet
 
-GamersNet is a platform that allows gamers to connect based on similar skills, levels and gaming interests. Users can create public posts searching for players for playing games with and then can send invites to players to connect. User profiles display the player’s skill, location, interests, ratings and other attributes. Contact information such as Discord and game accounts are kept private and can only be seen by other players once they connect with each other.
+GamersNet is a platform that allows gamers to connect based on similar skills, levels and gaming interests. Users can create public posts searching for other players to play with. Connected players can chat with each other to set up games and means of further communication. User profiles display the player’s skill, location, interests, ratings and other attributes. Contact information such as Discord and game accounts are kept private and can only be seen by other players once they connect with each other.
 
 ## Team Members
 
