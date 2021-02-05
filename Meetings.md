@@ -45,3 +45,13 @@ Things that were discussed:
 * Discussed addition chat feature from first meeting with TA
 * GitHub milestone/project work flow
 * README and wiki documentation
+
+Date | Start | Length
+--- | --- | ---
+Feb 5 2021 | 1:03pm CST | 1h 20m
+
+All group members were in attendance.  
+
+Things that were discussed:
+* Project presentation discussion
+* Beginning to structure presentation
