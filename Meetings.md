@@ -54,4 +54,4 @@ All group members were in attendance.
 
 Things that were discussed:
 * Project presentation discussion
-* Beginning to structure presentation
+* Beginning to structure presentation on Google Docs
