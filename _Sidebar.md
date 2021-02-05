@@ -1,5 +1,5 @@
 * [Home](https://github.com/itslupus/gamersnet/wiki)
 * [Meeting Times](https://github.com/itslupus/gamersnet/wiki/Meetings)
-* [Architecture](.github/architecture/Architecture.png)
+* [Architecture](https://github.com/itslupus/gamersnet/.github/architecture/Architecture.png)
 * [Tools & Tech](https://github.com/itslupus/gamersnet/wiki/Tools-&-Tech)
 * [Commit Guidelines](https://github.com/itslupus/gamersnet/blob/master/CONTRIBUTING.md)
