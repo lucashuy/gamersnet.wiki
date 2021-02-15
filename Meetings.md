@@ -55,3 +55,13 @@ All group members were in attendance.
 Things that were discussed:
 * Project presentation discussion
 * Beginning to structure presentation on Google Docs
+
+# Week 4
+Date | Start | Length
+--- | --- | ---
+Feb 12 2021 | 11:15am CST | 1h 00m
+
+All group members were in attendance.  
+
+Things that were discussed:
+* Worked on final proposal document and presentation marks to handin
