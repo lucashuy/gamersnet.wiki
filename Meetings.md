@@ -66,7 +66,7 @@ All group members were in attendance.
 Things that were discussed:
 * Worked on final proposal document and presentation marks to handin
 
-# Week 6
+# Week 5
 Date | Start | Length
 --- | --- | ---
 Feb 17 2021 | 11:20am CST | 1h 15m
@@ -76,3 +76,14 @@ All group members were in attendance.
 Things that were discussed:
 * Divided and assigned work - Account + Post
 * Got used to Figma for UI design
+
+# Week 6
+Date | Start | Length
+--- | --- | ---
+Feb 24 2021 | 1:20am CST | 1h
+
+All group members were in attendance.  
+
+Things that were discussed:
+* Worked on the 2 main epics
+* Created some pull requests to start merging the whole project to master
