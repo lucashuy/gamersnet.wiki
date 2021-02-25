@@ -1,0 +1,1 @@
+The test plan is a PDF document outlining the project's plan for testing. This can be found under `.github/test_plan.pdf` or via this [link](https://raw.githubusercontent.com/itslupus/gamersnet/master/.github/test_plan.pdf).
