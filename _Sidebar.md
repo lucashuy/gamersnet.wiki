@@ -6,5 +6,5 @@
 * [Design]()
   * [Block Diagram](https://github.com/itslupus/gamersnet/wiki/Block-Diagram)
   * [Class Diagram](https://github.com/itslupus/gamersnet/wiki/Class-Diagram)
-  * [User Stories/Schemas]()
+  * [User Stories/Schemas](https://github.com/itslupus/gamersnet/wiki/User-Stories)
 
