@@ -1,1 +1,0 @@
-![System Design Architecture](https://github.com/itslupus/gamersnet/blob/master/.github/architecture/Architecture.png)
