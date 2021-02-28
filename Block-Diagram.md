@@ -1,1 +1,1 @@
-![Block Diagram](https://github.com/itslupus/gamersnet/blob/frontend_post/diagrams/Block%20Diagram.png)
+![Block Diagram](https://raw.githubusercontent.com/itslupus/gamersnet/master/.github/BlockDiagram.png)
