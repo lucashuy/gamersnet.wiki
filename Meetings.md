@@ -80,10 +80,33 @@ Things that were discussed:
 # Week 6
 Date | Start | Length
 --- | --- | ---
-Feb 24 2021 | 1:20am CST | 1h
+Feb 24 2021 | 11:20am CST | 1h
 
 All group members were in attendance.  
 
 Things that were discussed:
 * Worked on the 2 main epics
 * Created some pull requests to start merging the whole project to master
+
+# Week 7
+Date | Start | Length
+--- | --- | ---
+
+# Week 8
+Date | Start | Length
+--- | --- | ---
+
+# Week 9
+Date | Start | Length
+--- | --- | ---
+Mar 14 2021 | 12:00pm CST | 30m
+
+In attendance:
+* Humarya
+* Jay
+* Lucas
+
+Things that were discussed:
+* Status check of progress
+* Discussed plan for week (finish at least old features)
+* Set out plan for seminar creation
