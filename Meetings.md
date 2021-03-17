@@ -113,7 +113,7 @@ Things that were discussed:
 
 Date | Start | Length
 --- | --- | ---
-Mar 17 2021 | 1:37pm CST | xxx
+Mar 17 2021 | 1:37pm CST | 2h
 
 All group members were in attendance.
 
