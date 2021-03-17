@@ -110,3 +110,12 @@ Things that were discussed:
 * Status check of progress
 * Discussed plan for week (finish at least old features)
 * Set out plan for seminar creation
+
+Date | Start | Length
+--- | --- | ---
+Mar 17 2021 | 1:37pm CST | xxx
+
+All group members were in attendance.
+
+Things that were discussed:
+* Created technical seminar presentation in Google Presentations
