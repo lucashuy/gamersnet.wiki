@@ -119,3 +119,13 @@ All group members were in attendance.
 
 Things that were discussed:
 * Created technical seminar presentation in Google Presentations
+
+Date | Start | Length
+--- | --- | ---
+Mar 19 2021 | 2:45pm CST | 1h
+
+All group members were in attendance.
+
+Things that were discussed:
+* Technical seminar group grading
+* Tasks that needed to be done for next week
