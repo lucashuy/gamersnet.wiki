@@ -130,7 +130,7 @@ Things that were discussed:
 * Technical seminar group grading
 * Tasks that needed to be done for next week
 
-# Week 9
+# Week 10
 Date | Start | Length
 --- | --- | ---
 April 02 2021 | 12:00pm CST | 30m
