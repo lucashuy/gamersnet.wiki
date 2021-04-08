@@ -80,55 +80,46 @@ Given user is logged in,
 * User profile page has an edit option that directs to an edit page
 * User can change profile info and save changes
 
-# User story #9; Post Creation:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
-> Given I’m in the role of a registered user to create a post
+# Feature: [Post Management](https://github.com/itslupus/gamersnet/issues/24) 
 
-> When I open the Login page
+## User Story: [Post Creation](https://github.com/itslupus/gamersnet/issues/9) #9
+**Scenario**: As a user, I want to be able to create a post searching for players.
+Given I’m in the role of a registered user to create a post
+* When I open the Login page
+* Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+* When I fill in the “Username” field with my registered Gamersnet username
+* And I fill in the “Password” field with my password
+* And the system shows the home page of Gamersnet indicating a successful login
+* When I click on Post
+* Then the system shows me the Create a Post form containing “Add Game Name”, “Description”, “num of Players”, “location”, "duration", "select ad date" fields which are required
+* When I fill in all the fields with valid data
+* Then I click Post to create a post
+* And the system redirects you to the home page of Gamersnet, which further shows the post that you created
 
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+## User Story: [Post Editing](https://github.com/itslupus/gamersnet/issues/23) #23
+**Scenario**: As a user, I want to be able to edit any of my posts.
+Given I’m in the role of a registered user to edit a post
+* When I open the Login page
+* Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+* When I fill in the “Username” field with my registered Gamersnet username
+* And I fill in the “Password” field with my password
+* And the system shows the home page of Gamersnet indicating a successful login
+* When I click on Profile, 
+* Then the system shows me the profile and list of posts you've created, each post contains an edit button
+* Then I click edit on some post
+* Then the system shows me the Edit Post form containing “Description”, “num of Players”, “location”, "duration", "select a date" fields to edit
+* When I update the fields and click on submit
+* System shows a list of posts updating the field of the post you pressed the edit button on
 
-> When I fill in the “Username” field with my registered Gamersnet username
 
-> And I fill in the “Password” field with my password
+## User Story: [Post Deletion](https://github.com/itslupus/gamersnet/issues/20) #20
+**Scenario**: As a user, I want to be able to delete a post.
+Given user is logged in,
+* users can view their own posts from their profile.
+* user can delete posts
+* Users should only be able to delete posts that exist
+* Users should not be able to delete other user's posts
 
-> And the system shows the home page of Gamersnet indicating a successful login
-
-> When I click on Post
-
-> Then the system shows me the Create a Post form containing “Add Game Name”, “Description”, “num of Players”, “location”, "duration", "select ad date" fields which are required
-
-> When I fill in all the fields with valid data
-
-> Then I click Post to create a post
-
-> And the system redirects you to the home page of Gamersnet, which further shows the post that you created
-
-# User story #23; Edit Post:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to edit a Post
-> Given I’m in the role of a registered user to edit a post
-
-> When I open the Login page
-
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-
-> When I fill in the “Username” field with my registered Gamersnet username
-
-> And I fill in the “Password” field with my password
-
-> And the system shows the home page of Gamersnet indicating a successful login
-
-> When I click on Profile, 
-
-> Then the system shows me the profile and list of posts you've created, each post contains an edit button
-
-> Then I click edit on some post
-
-> Then the system shows me the Edit Post form containing “Description”, “num of Players”, “location”, "duration", "select a date" fields to edit
-
-> When I update the fields and click on submit
-
-> System shows a list of posts updating the field of the post you pressed the edit button on
 
 # User story #45; Instant Messaging:
 **Scenario**: User logs in to their account with their credentials ( [Username: JayDemo, Password: demo], [Username2: LucasDemo, Password2: demo] ) chat with your friends
