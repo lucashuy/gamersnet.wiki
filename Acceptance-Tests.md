@@ -1,4 +1,4 @@
-# User story #1; Sign Up:
+# User story #3; Sign Up:
 **Scenario**: User registers for an account with valid data
 > Given I’m in the role of guest user
 
@@ -16,7 +16,7 @@
 
 > And the system shows the home page of Gamersnet indicating a successful login
 
-# User story #2; Login:
+# User story #32; Login:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
 > Given I’m in the role of a registered user
 
@@ -30,7 +30,7 @@
 
 > And the system shows the home page of Gamersnet indicating a successful login
 
-# User story #3; Change Password:
+# User story #35; Change Password:
 **Scenario**: Logged in user can change their password
 > Given I’m in the role of a logged-in user
 
@@ -60,7 +60,7 @@
 
 > the system shows the home page of Gamersnet indicating a successful change in password
 
-# User story #4; Profile Avatar:
+# User story #40; Profile Avatar:
 **Scenario**: User logs in to their account to change avatar
 > Given I’m in the role of a registered user
 
@@ -84,7 +84,7 @@
 
 > then the system shows the updated avatar in that component itself
 
-# User story #5; Post Creation:
+# User story #9; Post Creation:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
 > Given I’m in the role of a registered user to create a post
 
@@ -107,30 +107,7 @@
 > Then I click Post to create a post
 
 > And the system redirects you to the home page of Gamersnet, which further shows the post that you created
-
-# User story #6; Post Deletion:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to delete a Post
-> Given I’m in the role of a registered user to delete a post
-
-> When I open the Login page
-
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-
-> When I fill in the “Username” field with my registered Gamersnet username
-
-> And I fill in the “Password” field with my password
-
-> And the system shows the home page of Gamersnet indicating a successful login
-
-> When I click on Profile, 
-
-> Then the system shows me the profile and list of posts you've created, which contains a delete button
-
-> Then I click delete on some post
-
-> And the page is refreshed with a list of posts excluding the one you pressed the delete button on
-
-# User story #6; Edit Post:
+# User story #23; Edit Post:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to edit a Post
 > Given I’m in the role of a registered user to edit a post
 
@@ -155,6 +132,30 @@
 > When I update the fields and click on submit
 
 > System shows a list of posts updating the field of the post you pressed the edit button on
+
+# User story #20; Post Deletion:
+**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to delete a Post
+> Given I’m in the role of a registered user to delete a post
+
+> When I open the Login page
+
+> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+
+> When I fill in the “Username” field with my registered Gamersnet username
+
+> And I fill in the “Password” field with my password
+
+> And the system shows the home page of Gamersnet indicating a successful login
+
+> When I click on Profile, 
+
+> Then the system shows me the profile and list of posts you've created, which contains a delete button
+
+> Then I click delete on some post
+
+> And the page is refreshed with a list of posts excluding the one you pressed the delete button on
+
+
 
 
 
