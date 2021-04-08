@@ -1,4 +1,6 @@
-# User story #3; Sign Up:
+# Account/Profile/Signin
+
+## [Create User profile] (https://github.com/itslupus/gamersnet/issues/3) #3
 **Scenario**: User registers for an account with valid data
 > Given I’m in the role of guest user
 
@@ -16,8 +18,8 @@
 
 > And the system shows the home page of Gamersnet indicating a successful login
 
-# User story #32; Login:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
+## [Profile Avatar] (https://github.com/itslupus/gamersnet/issues/40) #40
+**Scenario**: User logs in to their account to change avatar
 > Given I’m in the role of a registered user
 
 > When I open the Login page
@@ -30,7 +32,17 @@
 
 > And the system shows the home page of Gamersnet indicating a successful login
 
-# User story #35; Change Password:
+> When I click on Profile, and then on edit profile
+
+> The system shows the component to select an image which should be 256 X 256 pixels or smaller
+
+> And I click the “select image” button to select an image from my gallery
+
+> And then click on upload to change the picture to the selected one
+
+> then the system shows the updated avatar in that component itself
+
+## [Enable password change] (https://github.com/itslupus/gamersnet/issues/35) #35
 **Scenario**: Logged in user can change their password
 > Given I’m in the role of a logged-in user
 
@@ -60,29 +72,28 @@
 
 > the system shows the home page of Gamersnet indicating a successful change in password
 
-# User story #40; Profile Avatar:
-**Scenario**: User logs in to their account to change avatar
+
+## [Account sign in] (https://github.com/itslupus/gamersnet/issues/32) #32
+
+**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
 > Given I’m in the role of a registered user
-
 > When I open the Login page
-
 > Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-
 > When I fill in the “Username” field with my registered Gamersnet username
-
 > And I fill in the “Password” field with my password
-
 > And the system shows the home page of Gamersnet indicating a successful login
 
-> When I click on Profile, and then on edit profile
 
-> The system shows the component to select an image which should be 256 X 256 pixels or smaller
+## [Profile Game Ranking] (https://github.com/itslupus/gamersnet/issues/49) #49
 
-> And I click the “select image” button to select an image from my gallery
 
-> And then click on upload to change the picture to the selected one
+## [User profile site Achievements] (https://github.com/itslupus/gamersnet/issues/54) #54
 
-> then the system shows the updated avatar in that component itself
+
+## [Edit profile info] (https://github.com/itslupus/gamersnet/issues/57) #57
+
+
+
 
 # User story #9; Post Creation:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
@@ -107,6 +118,7 @@
 > Then I click Post to create a post
 
 > And the system redirects you to the home page of Gamersnet, which further shows the post that you created
+
 # User story #23; Edit Post:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to edit a Post
 > Given I’m in the role of a registered user to edit a post
