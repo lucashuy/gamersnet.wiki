@@ -1,4 +1,4 @@
-# Account/Profile/Signin
+# [Account/Profile/Signin](https://github.com/itslupus/gamersnet/issues/2) 
 
 ## [Create User profile](https://github.com/itslupus/gamersnet/issues/3) #3
 **Scenario**: User registers for an account with valid data
