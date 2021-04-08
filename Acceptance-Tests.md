@@ -131,19 +131,18 @@ Given user/guest viewing posts from home page,
 ## User Story: [Filter search](https://github.com/itslupus/gamersnet/issues/14) #20
 **Scenario**: As a user, I want to be able to search posts by keywords.
 Given user/guest viewing posts from home page,
-* users can view their own posts from their profile.
-* user can delete posts
-* Users should only be able to delete posts that exist
-* Users should not be able to delete other user's posts
+* users search for posts containing the searched words. for example: searching Looking Players will show posts containing either or both words "Looking" and "Players"
+* users can exclude words from their search results. for example: searching -Looking will show posts that doesn't contain "Looking"
+* users can search for exact phrases putting "" around the phrase.
 
 **Scenario**: As a user, I want to be able to filter posts for games scheduled between specific date range, number of players.
 Given user/guest viewing posts from home page,
-* users can view their own posts from their profile.
-* user can delete posts
-* Users should only be able to delete posts that exist
-* Users should not be able to delete other user's posts
+* At first users need to search by a keyword which takes them to a secondary search page.
+* here they can filter posts by date range and number of players
 
-# User story #45; Instant Messaging:
+# Feature: [Connect with Players](https://github.com/itslupus/gamersnet/issues/46) 
+
+# User story: [Instant Messaging](https://github.com/itslupus/gamersnet/issues/45) #45
 **Scenario**: User logs in to their account with their credentials ( [Username: JayDemo, Password: demo], [Username2: LucasDemo, Password2: demo] ) chat with your friends
 
 * Given I’m in the role of a registered user to chat with friends
