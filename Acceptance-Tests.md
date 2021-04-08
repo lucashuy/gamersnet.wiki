@@ -54,15 +54,31 @@
 
 
 ## [Profile Game Ranking](https://github.com/itslupus/gamersnet/issues/49) #49
+**Scenario**: As a user, I want to be able to manage my game specific ranks
+* Login as a user.
+* Go to profile
+* Profile shows my game ranks(if any) below my username
+* If there is no game ranks we can click "edit profile"
+* Add/edit game rank from edit page
+* save changes and return to profile and refresh page
+* the profile displays game ranks
 
 
 ## [User profile site Achievements](https://github.com/itslupus/gamersnet/issues/54) #54
+**Scenario**: As a user, I want to display my site achievements
 
+Given user/guest viewing a profile, 
+* User profiles displays the user's achievements in the site based on how long the user has been using the site, 
+how active the user has been and ratings from other users.
+* Achievements are represented by small icons beside the avatar. 
+* user can see the achievement descriptions if they hover over the icons
 
 ## [Edit profile info](https://github.com/itslupus/gamersnet/issues/57) #57
+**Scenario**: As a user, I want to be able to edit my profile info
 
-
-
+Given user is logged in, 
+* User profile page has an edit option that directs to an edit page
+* User can change profile info and save changes
 
 # User story #9; Post Creation:
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
