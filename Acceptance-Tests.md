@@ -146,6 +146,8 @@
 
 > And I fill in the “Password” field with my password
 
+> And the system shows the home page of Gamersnet including Chats with your friends with their avatars
+
 > When I click on any username within chats,
 
 > the system shows the list of messages between you and the username you clicked on
@@ -158,8 +160,6 @@
 
 > And I fill in the “Password” field with my password2
 
-> And the system shows the home page of Gamersnet including Chats with your friends
-
 > Once you have both the tabs open,
 
 > and when you fill a message in both or either tab's "type your message" field,
@@ -167,6 +167,10 @@
 > when clicking on send
 
 > the system shows the message being sent instantly to the other user and getting updated in your chat window
+
+> When I click on the username in the chat window,
+
+> The system redirects me to the profile of the user
 
 
 
