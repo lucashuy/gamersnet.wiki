@@ -76,12 +76,12 @@
 ## [Account sign in] (https://github.com/itslupus/gamersnet/issues/32) #32
 
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
-> Given I’m in the role of a registered user
-> When I open the Login page
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-> When I fill in the “Username” field with my registered Gamersnet username
-> And I fill in the “Password” field with my password
-> And the system shows the home page of Gamersnet indicating a successful login
+* Given I’m in the role of a registered user
+* When I open the Login page
+* Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+* When I fill in the “Username” field with my registered Gamersnet username
+* And I fill in the “Password” field with my password
+* And the system shows the home page of Gamersnet indicating a successful login
 
 
 ## [Profile Game Ranking] (https://github.com/itslupus/gamersnet/issues/49) #49
