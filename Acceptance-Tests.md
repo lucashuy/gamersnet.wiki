@@ -120,45 +120,50 @@ Given user is logged in,
 * Users should only be able to delete posts that exist
 * Users should not be able to delete other user's posts
 
+# Feature: [Search for posts](https://github.com/itslupus/gamersnet/issues/24) 
+
+## User Story: [Game based search](https://github.com/itslupus/gamersnet/issues/13) #13
+**Scenario**: As a user, I want to be able to search posts by game name.
+
+Given user/guest viewing posts from home page,
+* users search for posts related to particular games by searching by the game name from the search bar.
+
+## User Story: [Filter search](https://github.com/itslupus/gamersnet/issues/14) #20
+**Scenario**: As a user, I want to be able to search posts by keywords.
+Given user/guest viewing posts from home page,
+* users can view their own posts from their profile.
+* user can delete posts
+* Users should only be able to delete posts that exist
+* Users should not be able to delete other user's posts
+
+**Scenario**: As a user, I want to be able to filter posts for games scheduled between specific date range, number of players.
+Given user/guest viewing posts from home page,
+* users can view their own posts from their profile.
+* user can delete posts
+* Users should only be able to delete posts that exist
+* Users should not be able to delete other user's posts
 
 # User story #45; Instant Messaging:
 **Scenario**: User logs in to their account with their credentials ( [Username: JayDemo, Password: demo], [Username2: LucasDemo, Password2: demo] ) chat with your friends
 
-> Given I’m in the role of a registered user to chat with friends
-
-> When I open the Login page
-
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-
-> When I fill in the “Username” field with my registered Gamersnet username
-
-> And I fill in the “Password” field with my password
-
-> And the system shows the home page of Gamersnet including Chats with your friends with their avatars
-
-> When I click on any username within chats,
-
-> the system shows the list of messages between you and the username you clicked on
-
-> and the system also shows the "type your message" field and send button
-
-> Open the Login page of Gamersnet on a different device (if not on localhost) or incognito tab(if using localhost)
-
-> When I fill in the “Username” field with my registered Gamersnet username2
-
-> And I fill in the “Password” field with my password2
-
-> Once you have both the tabs open,
-
-> and when you fill a message in both or either tab's "type your message" field,
-
-> when clicking on send
-
-> the system shows the message being sent instantly to the other user and getting updated in your chat window
-
-> When I click on the username in the chat window,
-
-> The system redirects me to the profile of the user
+* Given I’m in the role of a registered user to chat with friends
+* When I open the Login page
+* Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
+* When I fill in the “Username” field with my registered Gamersnet username
+* And I fill in the “Password” field with my password
+* And the system shows the home page of Gamersnet including Chats with your friends with their avatars
+* When I click on any username within chats,
+* the system shows the list of messages between you and the username you clicked on
+* and the system also shows the "type your message" field and send button
+* Open the Login page of Gamersnet on a different device (if not on localhost) or incognito tab(if using localhost)
+* When I fill in the “Username” field with my registered Gamersnet username2
+* And I fill in the “Password” field with my password2
+* Once you have both the tabs open,
+* and when you fill a message in both or either tab's "type your message" field,
+* when clicking on send
+* the system shows the message being sent instantly to the other user and getting updated in your chat window
+* When I click on the username in the chat window,
+* The system redirects me to the profile of the user
 
 
 
