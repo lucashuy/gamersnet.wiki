@@ -133,9 +133,10 @@
 
 > System shows a list of posts updating the field of the post you pressed the edit button on
 
-# User story #20; Post Deletion:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to delete a Post
-> Given I’m in the role of a registered user to delete a post
+# User story #45; Instant Messaging:
+**Scenario**: User logs in to their account with their credentials ( [Username: JayDemo, Password: demo], [Username2: LucasDemo, Password2: demo] ) chat with your friends
+
+> Given I’m in the role of a registered user to chat with friends
 
 > When I open the Login page
 
@@ -145,15 +146,33 @@
 
 > And I fill in the “Password” field with my password
 
-> And the system shows the home page of Gamersnet indicating a successful login
+> When I click on any username within chats,
 
-> When I click on Profile, 
+> the system shows the list of messages between you and the username you clicked on
 
-> Then the system shows me the profile and list of posts you've created, which contains a delete button
+> and the system also shows the "type your message" field and send button
 
-> Then I click delete on some post
+> Open the Login page of Gamersnet on a different device (if not on localhost) or incognito tab(if using localhost)
 
-> And the page is refreshed with a list of posts excluding the one you pressed the delete button on
+> When I fill in the “Username” field with my registered Gamersnet username2
+
+> And I fill in the “Password” field with my password2
+
+> And the system shows the home page of Gamersnet including Chats with your friends
+
+> Once you have both the tabs open,
+
+> and when you fill a message in both or either tab's "type your message" field,
+
+> when clicking on send
+
+> the system shows the message being sent instantly to the other user and getting updated in your chat window
+
+
+
+
+
+
 
 
 
