@@ -129,3 +129,14 @@ All group members were in attendance.
 Things that were discussed:
 * Technical seminar group grading
 * Tasks that needed to be done for next week
+
+# Week 9
+Date | Start | Length
+--- | --- | ---
+April 02 2021 | 12:00pm CST | 30m
+
+All group members were in attendance.
+
+Things that were discussed:
+* Making issues for bugs
+* finish rating feature, finish component tests
