@@ -108,8 +108,8 @@
 
 > And the system redirects you to the home page of Gamersnet, which further shows the post that you created
 
-# User story #5; Post Creation:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
+# User story #6; Post Deletion:
+**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to delete a Post
 > Given I’m in the role of a registered user to create a post
 
 > When I open the Login page
@@ -122,37 +122,16 @@
 
 > And the system shows the home page of Gamersnet indicating a successful login
 
-> When I click on Post
+> When I click on Profile, 
 
-> Then the system shows me the Login to Gamersnet form containing “Add Game Name”, “Description”, “num of Players”, “location”, "duration", "select ad date" fields which are required
+> Then the system shows me the profile and list of posts you've created, which contains a delete button
 
-> When I fill in all the fields with valid data
+> Then I click delete on some post
 
-> Then I click Post to create a post
+> And the page is refreshed with a list of posts excluding the one you pressed the delete button on
 
-> And the system redirects you to the home page of Gamersnet, which further shows the post that you created# User story #5; Post Creation:
-**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo ) to create a Post
-> Given I’m in the role of a registered user to create a post
 
-> When I open the Login page
 
-> Then the system shows me the Login to Gamersnet form containing “Username”, “Password” fields which are required
-
-> When I fill in the “Username” field with my registered Gamersnet username
-
-> And I fill in the “Password” field with my password
-
-> And the system shows the home page of Gamersnet indicating a successful login
-
-> When I click on Post
-
-> Then the system shows me the Login to Gamersnet form containing “Add Game Name”, “Description”, “num of Players”, “location”, "duration", "select ad date" fields which are required
-
-> When I fill in all the fields with valid data
-
-> Then I click Post to create a post
-
-> And the system redirects you to the home page of Gamersnet, which further shows the post that you created
 
 
 
