@@ -17,7 +17,7 @@
 > And the system shows the home page of Gamersnet indicating a successful login
 
 # User story #2; Login:
-**Scenario**: User logs in to their account with their credentials
+**Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
 > Given I’m in the role of a registered user
 
 > When I open the Login page
@@ -61,7 +61,7 @@
 > the system shows the home page of Gamersnet indicating a successful change in password
 
 # User story #4; Profile Avatar:
-**Scenario**: User logs in to their account with their credentials
+**Scenario**: User logs in to their account to change avatar
 > Given I’m in the role of a registered user
 
 > When I open the Login page
