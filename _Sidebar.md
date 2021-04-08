@@ -3,6 +3,7 @@
 * [Tools & Tech](https://github.com/itslupus/gamersnet/wiki/Tools-&-Tech)
 * [Commit Guidelines](https://github.com/itslupus/gamersnet/blob/master/CONTRIBUTING.md)
 * [Testing Plan](https://github.com/itslupus/gamersnet/wiki/Test-Plan)
+* [Acceptance Tests](https://github.com/itslupus/gamersnet/wiki/Acceptance-Tests)
 * Design
   * [Block Diagram](https://github.com/itslupus/gamersnet/wiki/Block-Diagram)
   * [Class Diagram](https://github.com/itslupus/gamersnet/wiki/Class-Diagram)
