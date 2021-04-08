@@ -76,5 +76,13 @@
 
 > When I click on Profile, and then on edit profile
 
+> The system shows the component to select an image which should be 256 X 256 pixels or smaller
+
+> And I click the “select image” button to select an image from my gallery
+
+> And then click on upload to change the picture to the selected one
+
+> then the system shows the updated avatar in that component itself
+
 
 
