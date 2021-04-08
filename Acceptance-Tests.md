@@ -140,9 +140,22 @@ Given user/guest viewing posts from home page,
 * At first users need to search by a keyword which takes them to a secondary search page.
 * here they can filter posts by date range and number of players
 
-# Feature: [Connect with Players](https://github.com/itslupus/gamersnet/issues/46) 
 
-# User story: [Instant Messaging](https://github.com/itslupus/gamersnet/issues/45) #45
+# Feature: [Rate a user](https://github.com/itslupus/gamersnet/issues/8) 
+## User story: [Rate Players](https://github.com/itslupus/gamersnet/issues/25) #25
+**Scenario**: As a user, I want to be able to rate the players I played with based on kindness, punctuality, how accurate their suggested skill level is.
+* Users should not be able to rate other users from my account
+* users can go to another user profile and add their rating
+* they can view the average ratings on user profiles
+
+## User story: [Comment on players profile](https://github.com/itslupus/gamersnet/issues/26) #26
+**Scenario**: As a user, I want to be able to comment on profiles
+* Users should only be able to comment on other profiles from their account.
+* Users should only be able to comment on existing users' profiles.
+* Users should only be able to comment if they are logged in.
+
+# Feature: [Connect with Players](https://github.com/itslupus/gamersnet/issues/46) 
+## User story: [Instant Messaging](https://github.com/itslupus/gamersnet/issues/45) #45
 **Scenario**: User logs in to their account with their credentials ( [Username: JayDemo, Password: demo], [Username2: LucasDemo, Password2: demo] ) chat with your friends
 
 * Given I’m in the role of a registered user to chat with friends
