@@ -1,6 +1,6 @@
-# [Account/Profile/Signin](https://github.com/itslupus/gamersnet/issues/2) 
+# Feature: [Account/Profile/Signin](https://github.com/itslupus/gamersnet/issues/2) 
 
-## [Create User profile](https://github.com/itslupus/gamersnet/issues/3) #3
+## User Story: [Create User profile](https://github.com/itslupus/gamersnet/issues/3) #3
 **Scenario**: User registers for an account with valid data
 * Given I’m in the role of guest user
 * When I open the Register page
@@ -11,7 +11,7 @@
 * Then the system should create an account/profile for me
 * And the system shows the home page of Gamersnet indicating a successful login
 
-## [Profile Avatar](https://github.com/itslupus/gamersnet/issues/40) #40
+## User Story:  [Profile Avatar](https://github.com/itslupus/gamersnet/issues/40) #40
 **Scenario**: User logs in to their account to change avatar
 * Given I’m in the role of a registered user
 * When I open the Login page
@@ -25,7 +25,7 @@
 * And then click on upload to change the picture to the selected one
 * then the system shows the updated avatar in that component itself
 
-## [Enable password change](https://github.com/itslupus/gamersnet/issues/35) #35
+## User Story: [Enable password change](https://github.com/itslupus/gamersnet/issues/35) #35
 **Scenario**: Logged in user can change their password
 * Given I’m in the role of a logged-in user
 * When I open the Login page
@@ -43,7 +43,7 @@
 * the system shows the home page of Gamersnet indicating a successful change in password
 
 
-## [Account sign in](https://github.com/itslupus/gamersnet/issues/32) #32
+## User Story: [Account sign in](https://github.com/itslupus/gamersnet/issues/32) #32
 **Scenario**: User logs in to their account with their credentials ( Username: JayDemo, Password: demo )
 * Given I’m in the role of a registered user
 * When I open the Login page
@@ -53,7 +53,7 @@
 * And the system shows the home page of Gamersnet indicating a successful login
 
 
-## [Profile Game Ranking](https://github.com/itslupus/gamersnet/issues/49) #49
+## User Story: [Profile Game Ranking](https://github.com/itslupus/gamersnet/issues/49) #49
 **Scenario**: As a user, I want to be able to manage my game specific ranks
 * Login as a user.
 * Go to profile
@@ -64,7 +64,7 @@
 * the profile displays game ranks
 
 
-## [User profile site Achievements](https://github.com/itslupus/gamersnet/issues/54) #54
+## User Story: [User profile site Achievements](https://github.com/itslupus/gamersnet/issues/54) #54
 **Scenario**: As a user, I want to display my site achievements
 
 Given user/guest viewing a profile, 
@@ -73,7 +73,7 @@ how active the user has been and ratings from other users.
 * Achievements are represented by small icons beside the avatar. 
 * user can see the achievement descriptions if they hover over the icons
 
-## [Edit profile info](https://github.com/itslupus/gamersnet/issues/57) #57
+## User Story: [Edit profile info](https://github.com/itslupus/gamersnet/issues/57) #57
 **Scenario**: As a user, I want to be able to edit my profile info
 
 Given user is logged in, 
