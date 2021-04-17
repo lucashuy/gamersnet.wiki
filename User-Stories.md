@@ -50,6 +50,10 @@
 * As a user, I want to be able to search for posts to find players that are playing my game.
 ![GameBasedSearch](https://github.com/itslupus/gamersnet/blob/master/.github/sequence_diagrams/game_posts.png)
 
+### [Change Profile Avatar](https://github.com/itslupus/gamersnet/issues/40)
+* As a user, I want to have an Avatar.
+![ChangeProfileAvatar](https://github.com/itslupus/gamersnet/blob/master/.github/sequence_diagrams/avatar_change.png)
+
 # Sprint 4
 
 ### [Add a comment](https://github.com/itslupus/gamersnet/issues/26)
